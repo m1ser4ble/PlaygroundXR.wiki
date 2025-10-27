@@ -1,7 +1,7 @@
 # 하고자 했던 것
 
 gltf model 을 rotate 하고 싶었음. 
-[jetliner-xr] (https://github.com/charlesmuchene/jetliner-xr/blob/8f6f870150ecaddc8c23910bf8724df92664e764/app/src/main/java/com/charlesmuchene/xr/ui/components/Jetliner.kt#L44) 의 코드를 모방해서 rotate 하고자 했음. 
+[jetliner-xr](https://github.com/charlesmuchene/jetliner-xr/blob/8f6f870150ecaddc8c23910bf8724df92664e764/app/src/main/java/com/charlesmuchene/xr/ui/components/Jetliner.kt#L44) 의 코드를 모방해서 rotate 하고자 했음. 
 
 # 문제 
 
