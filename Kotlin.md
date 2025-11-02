@@ -42,7 +42,11 @@ https://medium.com/@chetanshingare2991/kotlin-flows-a-complete-guide-to-asynchro
 주로 부수효과를 넣는 용도로 사용되는 구문. 
 값 생성과 부수효과를 같은 문맥에서 안전하게 구분해서 사용
 
+* Trailing Lambda 후행 람다
 
-runBlocking은 Kotlin 코루틴에서 일시적으로 일반 함수/스레드 환경을 코루틴 환경으로 변환하는 블록이다.
+어떤 함수의 마지막 인자가 함수일 때 lambda 식을 함수 호출의 끝으로 미뤄버릴 수 있음. 
+이는 lambda 의 동작을 강조하고 가독성을 높이는 효과가 있음. 
+
+* runBlocking은 Kotlin 코루틴에서 일시적으로 일반 함수/스레드 환경을 코루틴 환경으로 변환하는 블록이다.
 
 
