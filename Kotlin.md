@@ -13,7 +13,7 @@ Flows 는 cold stream 인데, 그것은 collect 될때까지 값을 방출하지
 Channels vs Flows
 Kotlin 은 두가지 형태의 비동기 스트림을 제공한다. 
 Channels ; 값을 주고받는데 사용됨. 
-Flows ; 값을 emit/collect 하는데 사용됨. 
+Flows ; 값을 emit/collect 하는데 사용됨. emit 이 producer, collect 가 consumer 인 구조의 pipeline
 
 
 
@@ -32,8 +32,20 @@ SharedFlow 의 특별한 유형. 이전에 emit 했던 value 들를 state 로 �
 
 * snapshotFlow
 
+snapshotFlow 는 상태 관측과 kotlin 코루틴의 강력함을 이어주는 Jetpack compose. 
+ coroutine scope 내에 있는 composable 의 현재 상태값을 캡쳐하고 그 상태에 대한 지속적인 변화를 관측할 수 있음. 
+
+recomposition 에 의해 불필요한 호출이 발생하는 것을 방지할 수 있다. Compse 에서 compsable 들은 그들의 상태가 변하면 recomposition 이 일어난다. 그러니까 그 함수가 다시 실행된다는 것이다. 굉장히 비효율적일 때는 logging,analytics 같은 부수효과를 위한 상태값들만 필요할 때다. 이놈들은 Recomposition 과는 다른 주기로 실행되어야하는 애들임. 
+그러니까 ui recomposition 이랑 처리 로직을 분리하고싶을 때 사용한다는 것. 
+예를 들면, 나는 별의 회전을 그릴 때 별의 회전각은 지속적으로 변하고, 이는 ui 의 상태 변화랑은 별개의 상태(회전각)임. ui 렌더링과 분리하기 위해 사용함. 
+
+snapshotFlow.collect{} 문에서 collect 는 suspend 함수로서 item 이 없을때까치 처리하고 item 이 없으면 suspend 함. 그러니까 이 이후로 control flow 가 넘어가지 않음. 
+
+
 ### 출처 
 https://medium.com/@chetanshingare2991/kotlin-flows-a-complete-guide-to-asynchronous-streams-in-android-e790a6a9e116
+https://medium.com/@tangkegaga/snapshotflow-3895096e6fd9
+
 
 
 ## Grammar
