@@ -1,5 +1,7 @@
 https://github.com/hiukim/mind-ar-js
 위의 github 에서도 비슷한 내용을 다룰 것이라고 봄. 
+https://scratchapixel.com/lessons/3d-basic-rendering/3d-viewing-pinhole-camera/how-pinhole-camera-works-part-1.html
+
 
 거의 대다수 gemini 의 도움을 받아 처리함.. 
 
